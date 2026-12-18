@@ -35,7 +35,7 @@ test('github: underscore read as a space', () => has('ghp 4fK9xQ2mZr7LwT1vB8nYc3
 test('openai / anthropic', () => { has('OPENAI_API_KEY=sk' + '-proj-AbCdEf0123456789GhIjKlMnOp', 'token:sk' + '-proj-AbCdEf0123456789GhIjKlMnOp'); has('key sk' + '-ant-api03-abcdefghijklmnopqrstuvwxyz012345', 'token:sk' + '-ant-api03-abcdefghijklmnopqrstuvwxyz012345'); });
 test('aws, google, slack, stripe', () => {
   has('AWS_ACCESS_KEY_ID = "AK' + 'IAQ7XR2MZ4WB5LNP3D"', 'token:AK' + 'IAQ7XR2MZ4WB5LNP3D');
-  has('maps key AI' + 'zaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY', 'token:AI' + 'zaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY');
+  has('maps key AI' + 'zaSyXFAKE0demo0key0for0tests0only00X', 'token:AI' + 'zaSyXFAKE0demo0key0for0tests0only00X');
   has('"xo' + 'xb-2048-7731-Hq7vT2pLmX9kWd4R"', 'token:xo' + 'xb-2048-7731-Hq7vT2pLmX9kWd4R');
   has('sk' + '_live_51HqLyjWDarjtT1zdp7dc', 'token:sk' + '_live_51HqLyjWDarjtT1zdp7dc');
 });
