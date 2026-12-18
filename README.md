@@ -23,7 +23,9 @@ Emails, IP addresses, API keys, paths with your name, phone numbers, QR codes. 1
 
 ## Screenshots
 
-<!-- Screenshots go here: the empty window, the editor with findings, and an exported clean image. -->
+<p align="center"><img src="docs/editor.png" width="860" alt="Screenshot Scrubber found 13 things to hide"></p>
+<p align="center"><img src="docs/exported.png" width="700" alt="The exported clean image"></p>
+<p align="center"><sub>A test screenshot with fake keys, a card, an IBAN, a JWT and a barcode, and the clean copy it exports. Tested on Windows 11 with a real screenshot too.</sub></p>
 
 ## What it finds
 
