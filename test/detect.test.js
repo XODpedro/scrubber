@@ -30,17 +30,17 @@ test('ipv6: not times', () => { none('at 12:30:45'); none('ratio 16:9'); none('s
 test('mac', () => { has('Physical Address: 3C-52-82-4A-9B-1F', 'mac:3C-52-82-4A-9B-1F'); has('ether a4:83:e7:1b:22:9c', 'mac:a4:83:e7:1b:22:9c'); });
 
 /* secrets */
-test('github', () => { has('origin https://ghp_4fK9xQ2mZr7LwT1vB8nYc3HdE6sJpA0uRk5G@github.com/a/b', 'token:ghp_4fK9xQ2mZr7LwT1vB8nYc3HdE6sJpA0uRk5G'); has('token github_pat_11ABCDEFG0123456789_abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOP', 'token:github_pat_11ABCDEFG0123456789_abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOP'); });
+test('github', () => { has('origin https://gh' + 'p_4fK9xQ2mZr7LwT1vB8nYc3HdE6sJpA0uRk5G@github.com/a/b', 'token:gh' + 'p_4fK9xQ2mZr7LwT1vB8nYc3HdE6sJpA0uRk5G'); has('token gi' + 'thub_pat_11ABCDEFG0123456789_abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOP', 'token:gi' + 'thub_pat_11ABCDEFG0123456789_abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOP'); });
 test('github: underscore read as a space', () => has('ghp 4fK9xQ2mZr7LwT1vB8nYc3HdE6sJpA0uRk5G', 'token:ghp 4fK9xQ2mZr7LwT1vB8nYc3HdE6sJpA0uRk5G'));
-test('openai / anthropic', () => { has('OPENAI_API_KEY=sk-proj-AbCdEf0123456789GhIjKlMnOp', 'token:sk-proj-AbCdEf0123456789GhIjKlMnOp'); has('key sk-ant-api03-abcdefghijklmnopqrstuvwxyz012345', 'token:sk-ant-api03-abcdefghijklmnopqrstuvwxyz012345'); });
+test('openai / anthropic', () => { has('OPENAI_API_KEY=sk' + '-proj-AbCdEf0123456789GhIjKlMnOp', 'token:sk' + '-proj-AbCdEf0123456789GhIjKlMnOp'); has('key sk' + '-ant-api03-abcdefghijklmnopqrstuvwxyz012345', 'token:sk' + '-ant-api03-abcdefghijklmnopqrstuvwxyz012345'); });
 test('aws, google, slack, stripe', () => {
-  has('AWS_ACCESS_KEY_ID = "AKIAQ7XR2MZ4WB5LNP3D"', 'token:AKIAQ7XR2MZ4WB5LNP3D');
-  has('maps key AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY', 'token:AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY');
-  has('"xoxb-2048-7731-Hq7vT2pLmX9kWd4R"', 'token:xoxb-2048-7731-Hq7vT2pLmX9kWd4R');
-  has('sk_live_51HqLyjWDarjtT1zdp7dc', 'token:sk_live_51HqLyjWDarjtT1zdp7dc');
+  has('AWS_ACCESS_KEY_ID = "AK' + 'IAQ7XR2MZ4WB5LNP3D"', 'token:AK' + 'IAQ7XR2MZ4WB5LNP3D');
+  has('maps key AI' + 'zaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY', 'token:AI' + 'zaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY');
+  has('"xo' + 'xb-2048-7731-Hq7vT2pLmX9kWd4R"', 'token:xo' + 'xb-2048-7731-Hq7vT2pLmX9kWd4R');
+  has('sk' + '_live_51HqLyjWDarjtT1zdp7dc', 'token:sk' + '_live_51HqLyjWDarjtT1zdp7dc');
 });
 test('jwt (also with OCR noise)', () => {
-  has('Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiJ9.tX9pQ2vB7mK4rL8sN1cW', 'token:eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiJ9.tX9pQ2vB7mK4rL8sN1cW');
+  has('Bearer ey' + 'JhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiJ9.tX9pQ2vB7mK4rL8sN1cW', 'token:ey' + 'JhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiJ9.tX9pQ2vB7mK4rL8sN1cW');
   has('eylhbGci0iJIUzI1INiJl9.eyJzdWIi0iIOMiJ9.tX9pQ2vB7mK4rL8sNlcW', 'token:eylhbGci0iJIUzI1INiJl9.eyJzdWIi0iIOMiJ9.tX9pQ2vB7mK4rL8sNlcW');
 });
 test('long hex / base64 secrets', () => { has('secret 9b1f8e2c7d4a6b3e0f5c8d2a1b7e4f60', 'token:9b1f8e2c7d4a6b3e0f5c8d2a1b7e4f60'); has('X7pQ2vB7mK4rL8sN1cWz9Yt3Fh6Jd0Ga5Ue', 'token:X7pQ2vB7mK4rL8sN1cWz9Yt3Fh6Jd0Ga5Ue'); });

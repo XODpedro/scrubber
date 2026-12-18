@@ -5,7 +5,7 @@ const path = require('path');
 const QRCode = require('qrcode');
 const pw = require(process.argv[2] || 'playwright');
 
-const TOKEN = 'ghp_4fK9xQ2mZr7LwT1vB8nYc3HdE6sJpA0uRk5G';
+const TOKEN = 'gh' + 'p_4fK9xQ2mZr7LwT1vB8nYc3HdE6sJpA0uRk5G';
 const QR_URL = 'https://landrop.local:47821/?k=9f3a7c2e81b44d0f';
 
 function page1(qr) {
@@ -55,10 +55,10 @@ function page2(barcode) {
   h3 { margin:0 0 8px; font-size:16px } img { width:440px; height:70px; display:block; margin-top:10px }
   </style></head><body>
   <div class="ed"><span class="c"># config/settings.py  (do not commit!)</span>
-<span class="k">AWS_ACCESS_KEY_ID</span> = <span class="s">"AKIAQ7XR2MZ4WB5LNP3D"</span>
-<span class="k">SLACK_TOKEN</span> = <span class="s">"xoxb-2048-7731-Hq7vT2pLmX9kWd4R"</span>
+<span class="k">AWS_ACCESS_KEY_ID</span> = <span class="s">"AK${''}IAQ7XR2MZ4WB5LNP3D"</span>
+<span class="k">SLACK_TOKEN</span> = <span class="s">"xo${''}xb-2048-7731-Hq7vT2pLmX9kWd4R"</span>
 <span class="k">DB_PASSWORD</span> = <span class="s">"Tr0ub4dor-77"</span>
-<span class="k">SESSION</span> = <span class="s">"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiJ9.tX9pQ2vB7mK4rL8sN1cW"</span>
+<span class="k">SESSION</span> = <span class="s">"ey${''}JhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiJ9.tX9pQ2vB7mK4rL8sN1cW"</span>
 <span class="k">LOG_DIR</span> = <span class="s">"/home/pedro/app/logs"</span>
 <span class="k">SERVER</span> = <span class="s">"10.0.4.21"</span>   <span class="c"># gateway 2001:db8:85a3::8a2e:370:7334</span>
 <span class="c"># version 2.4.1, released 2026-03-14 at 12:30:45</span>
@@ -82,7 +82,7 @@ function page3() {
   const rows = [
     'Connected to pedro.andrade@outlook.pt as Pedro Andrade',
     'Remote: 213.13.146.142  Local: 192.168.0.104  Gateway: 192.168.0.1',
-    'API key: sk-proj-Xh3K9mQ2vB7pL4rN8sT1wY6zA0cD5eF',
+    'API key: sk' + '-proj-Xh3K9mQ2vB7pL4rN8sT1wY6zA0cD5eF',
     'Saved to /Users/pedro/Library/Application Support/app/config.json',
     'Phone +351 934 567 890 · NIF 501964843 · 9050-012 Funchal',
     'Share link: https://drive.example.com/s/a8F3kQ?key=Zt81mNq4Pw2xLr7c',

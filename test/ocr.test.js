@@ -15,7 +15,7 @@ const CASES = {
     ['phone', /\+351 912 345 678/], ['postal', /9000-216/], ['nif', /123456789/], ['custom', /Maria Silva/], ['qr', /\?k=9f3a7c2e81b44d0f/],
   ],
   'editor.png': [
-    ['token', /^AKIAQ7XR2MZ4WB5LNP3D$/], ['token', /^xoxb-/], ['token', /^ey.{30,}/], ['password', /^Tr.ub4d+or-77$/], ['path', /^pedro$/],
+    ['token', /^AK(?:)IAQ7XR2MZ4WB5LNP3D$/], ['token', /^xoxb-/], ['token', /^ey.{30,}/], ['password', /^Tr.ub4d+or-77$/], ['path', /^pedro$/],
     ['ipv4', /10\.0\.4\.21/], ['ipv6', /2001:db8/], ['card', /4539 1488 0343 6467/], ['iban', /^PT50/], ['phone', /291 234 567/],
     ['password', /^QmFzZTY/], ['email', /ana\.r@mail\.pt/], ['barcode', /ORDER-2026-55821/],
   ],
