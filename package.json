@@ -1,0 +1,136 @@
+{
+  "name": "scrubber",
+  "productName": "Screenshot Scrubber",
+  "version": "0.1.0",
+  "description": "Hide emails, IPs, tokens, paths and QR codes in a screenshot before you share it. 100% offline.",
+  "main": "src/main.js",
+  "author": "XODpedro",
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/XODpedro/scrubber",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/XODpedro/scrubber.git"
+  },
+  "keywords": [
+    "screenshot",
+    "privacy",
+    "redact",
+    "ocr",
+    "pixelate",
+    "blur",
+    "offline",
+    "electron"
+  ],
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/detect.test.js && node test/ocr.test.js",
+    "dist": "electron-builder --publish never",
+    "dist:win": "electron-builder --win portable nsis --x64 --publish never",
+    "dist:mac": "electron-builder --mac --publish never",
+    "dist:linux": "electron-builder --linux --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "pngjs": "^7.0.0",
+    "qrcode": "^1.5.4"
+  },
+  "build": {
+    "appId": "com.xodpedro.scrubber",
+    "productName": "Screenshot Scrubber",
+    "copyright": "Made by XODpedro",
+    "artifactName": "ScreenshotScrubber-${version}-${os}-${arch}.${ext}",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "build/icon.png",
+      "package.json",
+      "!test",
+      "!**/*.map",
+      "!node_modules/@tesseract.js-data/*/4.0.0/**",
+      "!node_modules/tesseract.js-core/*.wasm.js",
+      "!node_modules/tesseract.js-core/*-lstm.{js,wasm}",
+      "!node_modules/tesseract.js/dist/**",
+      "!node_modules/tesseract.js/{docs,examples,scripts,benchmarks,tests}/**",
+      "!node_modules/@zxing/library/{esm,es2015,umd}/**"
+    ],
+    "asarUnpack": [
+      "node_modules/tesseract.js/**",
+      "node_modules/tesseract.js-core/**",
+      "node_modules/bmp-js/**",
+      "node_modules/idb-keyval/**",
+      "node_modules/is-url/**",
+      "node_modules/node-fetch/**",
+      "node_modules/whatwg-url/**",
+      "node_modules/tr46/**",
+      "node_modules/webidl-conversions/**",
+      "node_modules/encoding/**",
+      "node_modules/iconv-lite/**",
+      "node_modules/safer-buffer/**",
+      "node_modules/opencollective-postinstall/**",
+      "node_modules/regenerator-runtime/**",
+      "node_modules/wasm-feature-detect/**",
+      "node_modules/zlibjs/**"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "ScreenshotScrubber-${version}-portable.exe",
+      "unpackDirName": "ScreenshotScrubber"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "ScreenshotScrubber-${version}-setup.exe"
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "category": "public.app-category.utilities",
+      "icon": "build/icon.png"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Graphics",
+      "icon": "build/icon.png",
+      "maintainer": "XODpedro",
+      "executableName": "scrubber"
+    }
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/por": "^1.0.0",
+    "@zxing/library": "^0.21.3",
+    "jsqr": "^1.4.0",
+    "tesseract.js": "^7.0.0"
+  }
+}
